@@ -1,0 +1,41 @@
+﻿body.index-page
+{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+body.index-page button
+{
+    width: 500px;
+    height: 200px;
+    background-color: black;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hangman-instance
+{
+    transform-origin: top center;
+}
+
+.hangman-instance.swing-in
+{
+    animation: hangmanSwingIn 2.8s ease-out forwards;
+}
+
+@keyframes hangmanSwingIn
+{
+    0%    { transform: rotate(28deg); }
+    10%   { transform: rotate(-20deg); }
+    22%   { transform: rotate(14deg); }
+    36.4% { transform: rotate(-10deg); }
+    53.7% { transform: rotate(7deg); }
+    74.4% { transform: rotate(-4deg); }
+    99.3% { transform: rotate(1deg); }
+    100%  { transform: rotate(0); }
+}
